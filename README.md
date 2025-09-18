@@ -1,4 +1,4 @@
 # Ayushi-gupta
-This is my fist repository.
+This is my first repository.
 <br>
 Author = Ayushi gupta
